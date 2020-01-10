@@ -1,0 +1,1 @@
+Goran, add here table with description of ULX3S pins that we are going to use in this project.
