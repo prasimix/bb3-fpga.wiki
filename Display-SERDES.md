@@ -3,4 +3,6 @@ LVDS to RGB: [DS90CF363B](https://www.ti.com/product/DS90CF363B)
 RGB to LVDS: [DS90CF364A](https://www.ti.com/product/DS90CF364A) 
 
 ### Literature
-TI: [An Introduction to FPD Link](https://www.ti.com/lit/pdf/snla045) 
+* TI: [An Introduction to FPD Link](https://www.ti.com/lit/pdf/snla045)
+* TI: [AN-1085 FPD-Link PCB and Interconnect Design-In Guidelines](https://www.ti.com/lit/pdf/SNLA002)
+* TI: [High-Speed Layout Guidelines for Reducing EMI for LVDS SerDes Designs](https://www.ti.com/lit/pdf/SNLA302)
