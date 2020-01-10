@@ -8,5 +8,10 @@ Ch | Res. | Inputs | Name | Sampling rate [SPS] | Interface | Price
 6 | 16 | Single-Ended | [ADS8556](https://www.ti.com/product/ADS8556) | 630K | Parallel, SPI | [€14.18](https://hr.mouser.com/ProductDetail/595-ADS8556IPM)
 8 | 16 | Single-Ended | [ADS8568](https://www.ti.com/product/ADS8568) | 500K | Parallel, SPI | [€15.79](https://hr.mouser.com/ProductDetail/595-ADS8556IPM)
 
+Input buffering:
+
+* [OPA2210](https://www.ti.com/product/OPA2210)
+
+
 
  
